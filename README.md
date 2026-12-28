@@ -17,7 +17,7 @@
 
 - [Agent Skills 学习清单](resources/skills.md)：官方技能仓库、规范和社区精选合集
 - [开源大模型学习清单](resources/open-models.md)：主流开源模型各自的特点，适合拿来学什么
-- [AI 概念地图](concept-map/index.html)：把学过的概念按一次回答的流程串成一张图，学一个补一个
+- [AI 概念地图](concept-map/index.html)：把概念按模型层、流水线/应用层、产品层、具身智能层四层串成一张图，学一个补一个
 
 ## 我对这两个岗位的理解
 
